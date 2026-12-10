@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-10T09:11:42.649671+00:00 by Eclipse SUMO sumo 1.27.1
+-->
+
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="Agentic_Intersection.net.xml"/>
+        <route-files value="Agentic_Intersection.rou.xml"/>
+    </input>
+
+</sumoConfiguration>
