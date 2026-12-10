@@ -7,7 +7,7 @@
     <!-- VTypes -->
     <vType id="ambulance" vClass="emergency"/>
     <!-- Vehicles, persons and containers (sorted by depart) -->
-    <flow id="amb_1" type="ambulance" begin="0.00" end="1200.00" perHour="10.00" color="0,255,187" from="WD1" to="ED1"/>
+    <flow id="amb_1" type="ambulance" begin="0.00" end="1200.00" period="70" color="0,255,187" from="WD1" to="ED1"/>
     <flow id="f_0" begin="0.00" end="1200.00" perHour="100.00" from="EU1" to="WU1"/>
     <flow id="f_1" begin="0.00" end="1200.00" perHour="50.00" color="green" from="EU1" to="NR1"/>
     <flow id="f_2" begin="0.00" end="1200.00" perHour="50.00" color="red" from="EU1" to="SL1"/>
